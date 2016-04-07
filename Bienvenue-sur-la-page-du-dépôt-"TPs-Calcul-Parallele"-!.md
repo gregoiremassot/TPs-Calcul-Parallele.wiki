@@ -2,7 +2,7 @@
 
 ## C'est quoi ?
 
-C'est un programme qui résous l'équation de Laplace sur un cube de dimension d en utilisant un algorithme parallèle.
+C'est un programme qui résout l'équation de Laplace sur un cube de dimension d en utilisant un algorithme parallèle.
 
 L'intérêt est d'utiliser pleinement la puissance de calcul disponible sur un ordinateur/un cluster.
 
