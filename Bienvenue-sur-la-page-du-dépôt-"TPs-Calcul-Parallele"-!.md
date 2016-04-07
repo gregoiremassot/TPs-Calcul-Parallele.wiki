@@ -2,7 +2,11 @@
 
 # C'est quoi ?
 
+C'est un programme qui résous l'équation de Laplace sur un cube de dimension d en utilisant un algorithme parallèle.
+
 # Avec quels outils ?
+
+Le programme est écrit en C++ muni de la bibliothèque OpenMPI.
 
 # A quelle occasion ?
 
