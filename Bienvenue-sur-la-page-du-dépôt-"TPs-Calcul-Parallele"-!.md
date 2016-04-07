@@ -4,6 +4,8 @@
 
 C'est un programme qui résous l'équation de Laplace sur un cube de dimension d en utilisant un algorithme parallèle.
 
+L'intérêt est d'utiliser pleinement la puissance de calcul disponible sur un ordinateur/un cluster.
+
 # Avec quels outils ?
 
 Le programme est écrit en C++ muni de la bibliothèque OpenMPI.
